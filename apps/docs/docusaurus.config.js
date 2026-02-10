@@ -46,6 +46,11 @@ const config = {
             label: 'Documentacion'
           },
           {
+            href: 'https://docmostdocmostlatest-production-78b4.up.railway.app/',
+            position: 'right',
+            label: 'Wiki'
+          },
+          {
             href: 'https://github.com/abarrientos-sizelabs/sizelabs-docs',
             position: 'right',
             label: 'Repositorio'
