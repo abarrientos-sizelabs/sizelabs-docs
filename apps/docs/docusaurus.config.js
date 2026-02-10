@@ -23,7 +23,7 @@ const config = {
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
           routeBasePath: '/',
-          editUrl: 'https://github.com/sizelabs/sizelabs-docs/edit/main/apps/docs/'
+          editUrl: 'https://github.com/abarrientos-sizelabs/sizelabs-docs/edit/main/apps/docs/'
         },
         blog: false,
         theme: {
@@ -45,7 +45,7 @@ const config = {
             label: 'Documentacion'
           },
           {
-            href: 'https://github.com/sizelabs/sizelabs-docs',
+            href: 'https://github.com/abarrientos-sizelabs/sizelabs-docs',
             position: 'right',
             label: 'Repositorio'
           }
