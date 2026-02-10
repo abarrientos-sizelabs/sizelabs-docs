@@ -1,0 +1,4 @@
+{
+  "buildCommand": "cd apps/docs && npm install && npm run build",
+  "outputDirectory": "apps/docs/build"
+}
