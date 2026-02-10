@@ -1,0 +1,32 @@
+:root {
+  /* Sizelabs brand palette */
+  --sl-brand-black: #1e1e1e;
+  --sl-brand-white: #f9f9f9;
+  --sl-secondary: #b4dae6;
+  --sl-secondary-light: #d9ecf3;
+  --sl-tertiary: #f58c0c;
+  --sl-tertiary-light: #fff9e6;
+  --sl-blue-neutral: #3d6dc2;
+  --sl-blue-dark: #132453;
+  --sl-blue-power: #282eb3;
+  --sl-blue-power-light: #dae8ff;
+
+  /* Docusaurus theme tokens */
+  --ifm-color-primary: var(--sl-blue-neutral);
+  --ifm-color-primary-dark: var(--sl-blue-power);
+  --ifm-color-primary-darker: var(--sl-blue-dark);
+  --ifm-color-primary-darkest: var(--sl-brand-black);
+  --ifm-color-primary-light: var(--sl-blue-power-light);
+  --ifm-color-primary-lighter: var(--sl-secondary-light);
+  --ifm-color-primary-lightest: var(--sl-brand-white);
+  --ifm-font-family-base: "IBM Plex Sans", system-ui, -apple-system, Arial, sans-serif;
+  --ifm-background-color: var(--sl-brand-white);
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.015em;
+}
+
+code {
+  background-color: var(--sl-blue-power-light);
+}
