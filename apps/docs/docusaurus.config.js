@@ -21,6 +21,7 @@ const config = {
       /** @type {import('@docusaurus/preset-classic').Options} */
       ({
         docs: {
+          path: 'pages',
           sidebarPath: require.resolve('./sidebars.js'),
           routeBasePath: '/',
           editUrl: 'https://github.com/abarrientos-sizelabs/sizelabs-docs/edit/main/apps/docs/'

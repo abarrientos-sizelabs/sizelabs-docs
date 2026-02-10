@@ -8,7 +8,7 @@ Monorepo con documentación y wiki para Sizelabs.
 /
   apps/
     docs/     ← Docusaurus (Vercel)
-      docs/   ← Contenido markdown
+      pages/  ← Contenido markdown
       src/
       static/
     wiki/     ← DocMost (Railway, futuro)
@@ -33,5 +33,5 @@ DocMost (futuro) se desplegará en Railway desde `apps/wiki/`.
 
 ## Contribuir
 
-- SOPs: usar plantilla en `apps/docs/docs/procesos/sop-template.md`.
+- SOPs: usar plantilla en `apps/docs/pages/procesos/sop-template.md`.
 - Documentar solo procesos actuales.
